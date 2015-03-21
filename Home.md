@@ -1,7 +1,7 @@
 Wiki stranice: SI2014tim4
 
 ---
-# Sadržaj
+## Sadržaj
 ---
-
-* Zapisnik sa intervjua
+### Dokumentacija
+* [Zapisnik sa intervjua](https://github.com/SI2014Tim4/SIProjekatTim4/wiki/Zapisnik-sa-intervjua)
