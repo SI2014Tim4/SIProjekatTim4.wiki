@@ -52,7 +52,7 @@ Osim malih plinskih boca postoje i veliki rezervari koje možemo iznajmljivati i
 ***
 `11. Možete nam nabrojati kakve sve vrste izvještaja koristite u vašem radu?`
 
-Izvještaji koji bi nam bili korisni su trenutno stanje svih plinskih rezervoara, malih i velikih, koje imamo trenutno na raspolaganju u skladištu. Također je bitno za velike plinske rezervare, za razliku od malih, da je za njih potrebno punjenje, tako da za njih moramo imati u interval punjenja. To je najčešće dvije godine, tako da moramo znati kada se ti veliki rezervari pune. To ne fakturišemo korisniku nego mi moramo da znamo kada treba otići napuniti taj veliki plinski rezervar i to uradimo. Ali moramo imati evidenciju kada je to urađeno i kada je potrebno ponovo da se uradi. Također za velike plinske rezervare nam je bitan i serijski broj. Ako je rezervar od hiljadu litara tačno da znamo kako koji se gdje kreće pomoću serijskog broja, za razliku od malih plinskih boca gdje nam to nije bitno, bitno nam je da imamo isto na stanju i da smo izdali 10, da nam je vraćeno 20.
+Izvještaji koji bi nam bili korisni su trenutno stanje svih plinskih rezervoara, malih i velikih, koje imamo trenutno na raspolaganju u skladištu. Također je bitno za velike plinske rezervare, za razliku od malih, da je za njih potrebno baždarenje, tako da za njih moramo imati interval baždarenja. To je najčešće dvije godine, tako da moramo znati kada se ti veliki rezervari baždare. To ne fakturišemo korisniku nego mi moramo da znamo kada treba otići baždariti taj veliki plinski rezervar i to uradimo. Ali moramo imati evidenciju kada je to urađeno i kada je potrebno ponovo da se uradi. Također za velike plinske rezervare nam je bitan i serijski broj. Ako je rezervar od hiljadu litara tačno da znamo kako koji se gdje kreće pomoću serijskog broja, za razliku od malih plinskih boca gdje nam to nije bitno, bitno nam je da imamo isto na stanju i da smo izdali 10, da nam je vraćeno 20.
 ***
 `12. Hoćete reći da se stalno mora pratiti koji broj boca imamo u skladišu na stanju ?`
 
@@ -60,11 +60,11 @@ Da.
 ***
 `13. Koje vrste dodatnih usluga vršite pored punjenja, da li ima još nešto?`
 
-Samo punjenje plina i prodaja. Osnovne usluge su prodaja i iznajmljivanje plinskih rezervara malih i velikih rezervoara. Što se tiče punjenja, samo nam treba evidencija da je to urađeno.
+Samo punjenje plina i prodaja. Osnovne usluge su prodaja i iznajmljivanje plinskih rezervara malih i velikih rezervoara. Što se tiče baždarenja, samo nam treba evidencija da je to urađeno.
 ***
 `14. Da li upozoravate vaše korisnike da se približava rok kada treba da se baždare?`
 
-Ne upozoravamo, već vidimo ako je došlo vrijeme za punjenje onda nazovemo i dogovorimo se sa njima kada možemo doći da napunimo rezervoar. 
+Ne upozoravamo, već vidimo ako je došlo vrijeme za baždarenje onda nazovemo i dogovorimo se sa njima kada možemo doći da baždarimo rezervoar. 
 ***
 `15. Da li se nakon punjenja rezervoara izdaje neki dokument validnosti?`
 
@@ -84,7 +84,7 @@ To je u sklopu punjena rezervoara. Uradi se kompletan proces i onda se provjeri 
 ***
 `19. Da li stalni kupci imaju neke specijalne pogodnosti?`
 
-Sa svakim pojedinačno se dogovara cijena tako da može se odretiti spcifična cijena za svakog korisnika posebno tako da možemo nekome smanjiti i povećati.
+Sa svakim pojedinačno se dogovara cijena tako da može se odrediti specifična cijena za svakog korisnika posebno tako da možemo nekome smanjiti i povećati.
 ***
 `20. Pored serijskog broja, koje su vam osobine važne za vaše velike i male plinske rezervare?`
 
@@ -96,5 +96,5 @@ Osnovni podaci koji su bitni za poslovanje, za pravna lica PDV broj,ID broj, naz
 ***
 `22. Koje krucijalnosti su vam najbitnije u vašem radu?`
 
-Bitno je da znamo gdje se šta nalazi tako da možemo na jednostavan način dobiti pregled na trenutnu situaciju u skladištu i trenutnu situaciju kod određenog klijenta. Na primjer da vidimo šta nam je kod "Petrol" pumpi izdato, da možemo pratiti karticu velikih rezervoara odnosno sve promjene koje su se nad njim dešavala. Ili na primjer ulaz u skladište iznajmljen određenom klijentu na nekoj lokaciji, urađeno je punjenje, rezervar je vraćn, izdat je drugom komitentu. Bitan je hronološki pregled svih aktivnosti koji su se dešavale na konkretnom rezervaru. Za male rezervare nam nije toliko važno zato što one mogu biti ili pune ili prazne i često se pune.
+Bitno je da znamo gdje se šta nalazi tako da možemo na jednostavan način dobiti pregled na trenutnu situaciju u skladištu i trenutnu situaciju kod određenog klijenta. Na primjer da vidimo šta nam je kod "Petrol" pumpi izdato, da možemo pratiti karticu velikih rezervoara odnosno sve promjene koje su se nad njim dešavala. Ili na primjer ulaz u skladište iznajmljen određenom klijentu na nekoj lokaciji, urađeno je baždarenje, rezervar je vraćen, izdat je drugom komitentu. Bitan je hronološki pregled svih aktivnosti koji su se dešavale na konkretnom rezervaru. Za male rezervare nam nije toliko važno zato što one mogu biti ili pune ili prazne i često se pune.
 ***
